@@ -22,11 +22,11 @@
   "curseforgeUrl": null,
   "wowupListingUrl": null,
   "avatar": {
-    "source": "logo.svg",
-    "png": "logo.png",
-    "width": 400,
-    "height": 400,
+    "source": "logo-fantasy.png",
+    "png": "logo-fantasy.png",
+    "width": 1254,
+    "height": 1254,
     "license": "MIT",
-    "provenance": "Original RSIF / FOREVER typographic project branding by Bruno Wellick. No Blizzard artwork. Not an in-game icon asset. PNG rendered with Pillow and the installed Noto Sans Bold font; no font binary is distributed."
+    "provenance": "Original RSIF FOREVER fantasy project branding commissioned by Bruno Wellick and generated with OpenAI image_gen on 2026-11-30. Gold arcane emblem and infinity motif; no Blizzard assets or specialization icons used as inputs. Original generated PNG preserved without resizing or retouching. See ARTWORK.md and logo-fantasy.prompt.md."
   }
 }

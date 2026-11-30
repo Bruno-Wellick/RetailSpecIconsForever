@@ -1,5 +1,7 @@
 # RetailSpecIconsForever
 
+<p align="center"><img src="https://raw.githubusercontent.com/Bruno-Wellick/RetailSpecIconsForever/main/distribution/logo-fantasy.png" alt="Logo de RetailSpecIconsForever: emblema dorado RSIF FOREVER con luz arcana turquesa" width="256" height="256"></p>
+
 [English](README.en.md) · **Autor: Bruno Wellick**
 
 Addon visual para **WoW Forever/Camelot, interfaz 16001**, sin dependencias obligatorias. Usa el **arte original de especializaciones retail 12.1.5.70783**, comprobado en el cliente. La compatibilidad se determina por el proyecto nativo, sus APIs y los datos de las ramas, sin una lista cerrada de números de parche. No incluye ilustraciones alternativas ni modifica archivos del juego.

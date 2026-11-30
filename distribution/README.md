@@ -1,6 +1,6 @@
 # Publishing the Forever beta
 
-Author: **Bruno Wellick**. The project logo is original typographic branding, not a game icon. Code and documentation are MIT; Blizzard artwork is referenced from the client and is not redistributed.
+Author: **Bruno Wellick**. The current project logo is original fantasy branding generated with OpenAI image_gen; its provenance and MIT license are recorded in [ARTWORK.md](ARTWORK.md). Blizzard specialization artwork is referenced from the client and is not redistributed.
 
 `project.json` records actual publication IDs and URLs. Null values mean that the service has not assigned or confirmed them. Preparation alone is not publication or approval.
 
@@ -31,7 +31,7 @@ Reference: [WowUp Hub documentation](https://wowup.io/guide/wowup/hub). GitHub p
 
 ## CurseForge
 
-Use the signed-in author dashboard to create a World of Warcraft Addons project with the title, English summary and MIT license in `project.json`, the English description in `project-description.md`, and the 400×400 `logo.png` avatar.
+Use the signed-in author dashboard to create a World of Warcraft Addons project with the title, English summary and MIT license in `project.json`, the English description in `project-description.md`, and the square `logo-fantasy.png` avatar (1254×1254, exceeding the 400×400 minimum).
 
 Upload the main ZIP with `changelog.md`, select **Beta** and the actual **Forever 1.60.1** game version offered by the service, and submit for moderation. Enable third-party distribution if offered so compatible managers may obtain it. Record the assigned project ID and public URLs only after creation. Add `X-Curse-Project-ID` to the TOC only when the real project ID exists.
 

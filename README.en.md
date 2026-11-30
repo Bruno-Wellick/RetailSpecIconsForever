@@ -1,5 +1,7 @@
 # RetailSpecIconsForever
 
+<p align="center"><img src="https://raw.githubusercontent.com/Bruno-Wellick/RetailSpecIconsForever/main/distribution/logo-fantasy.png" alt="RetailSpecIconsForever logo: gold RSIF FOREVER emblem with turquoise arcane light" width="256" height="256"></p>
+
 [Español](README.md) · **Author: Bruno Wellick**
 
 Original retail specialization artwork for **WoW Forever/Camelot, interface 16001**. The addon changes icons in confirmed talent-branch contexts while keeping game names, identities, talents and behavior intact. It references Blizzard's original artwork already available in the client; it does not install an alternative art pack or modify game archives.
