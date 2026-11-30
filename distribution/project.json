@@ -4,7 +4,7 @@
   "slug": "retail-spec-icons-forever",
   "author": "Bruno Wellick",
   "label": "RetailSpecIconsForever 0.2.1 Beta",
-  "summary": "Original retail specialization artwork for verified talent branches in WoW Forever.",
+  "summary": "Original retail spec icons for WoW Forever talent branches, spellbook tabs and TalentsForeverBook. English/Spanish UI, previews and an optional API.",
   "version": "0.2.1",
   "releaseType": "beta",
   "license": "MIT",
@@ -30,5 +30,6 @@
     "provenance": "Original RSIF FOREVER fantasy project branding commissioned by Bruno Wellick and generated with OpenAI image_gen on 2026-11-30. Gold arcane emblem and infinity motif; no Blizzard assets or specialization icons used as inputs. Original generated PNG preserved without resizing or retouching. See ARTWORK.md and logo-fantasy.prompt.md."
   },
   "curseforgeFileId": 9939214,
-  "curseforgeStatus": "submitted-public-availability-unverified"
+  "curseforgeStatus": "submitted-public-availability-unverified",
+  "curseforgeDescriptionStatus": "prepared-not-saved"
 }
