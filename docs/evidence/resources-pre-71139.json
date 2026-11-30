@@ -1,0 +1,689 @@
+{
+  "132355": {
+    "fileDataID": 132355,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "9d7a3bf72bc7568db8191da82b4341b28e1ee6376907ac795e324859cb574f03",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "91d18b5aae28ad1f6f96c1264d24c010",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "132347": {
+    "fileDataID": 132347,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "d1a1228d09fe7c5be53abe3f1e254d33d1896b6a47fa229f8946690ba967120b",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "bbff69428bc86be4c644a551c03cc917",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "132341": {
+    "fileDataID": 132341,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "c21fca193406c61b1b53e887925c72307f1b164481e09657aea5e4c2d4d7fbc9",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "4f6366f905401c74c2331d754199fc17",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "135920": {
+    "fileDataID": 135920,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "1a2a601ca07a2657c5210a8690a6a9cdfa36a0305a2d4767a0774241434518a6",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "e0230971701334edaa22945ba0c98554",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "236264": {
+    "fileDataID": 236264,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "cb638321581a859e41105c9ee29bf93e33f28f6df04e1a14ccad78170d4ef797",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "8d15ecdffad585e96125e11d417ae1c8",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "135873": {
+    "fileDataID": 135873,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "291da5a88550275111d090339182b09905df3fafb01b52fa6954edd5aff1c417",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "2fa45cd47551d31416e792565b1b7670",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "461112": {
+    "fileDataID": 461112,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "a6f03be0f398b716686037350b1c1e0990e1fdc0e5f81c18c3a8df1ab3b8db90",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "01f3cbc59151c490dfb5d1896f281bee",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "236179": {
+    "fileDataID": 236179,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "b25c09797d3dd6c5e9712c3f1846c40db1a37c65b1942a72ace55c44c1959dce",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "e2734c62d5dab2bd9ec57aa68680b00a",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "236270": {
+    "fileDataID": 236270,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "bc97f27face21a05bbad3509f10f4cc16f38c705f2081139d127eaf51b92d167",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "f8da68d1671cb237e22ec0a4684d11b9",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "132320": {
+    "fileDataID": 132320,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "32919ff033b2b72bf472f5b623902390549057d88f87cf8c847d3630c7642fed",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "18834e9d00087ee35a8c7d3b8005ef03",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "135940": {
+    "fileDataID": 135940,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "5dd2259f2107e64cef549e27e4cb5f9d2758f6e3d0a3132fdccfd63790cd17bb",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "1f556bb4eb4f67973a0247e454dee190",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "237542": {
+    "fileDataID": 237542,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "e5fb1c7237a887da5d3bb8d7c12b237d1287d5875a801e429bcb76176a235a45",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "b517a327f1f1a5209ebcdf3cc2d4966c",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136207": {
+    "fileDataID": 136207,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "a98e86f28627e596bff3bbc2024c334885be624aa4b03d871dba1822f39ee086",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "a4908b46a44816bd382e1e10b4270eeb",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136048": {
+    "fileDataID": 136048,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "abd138a73e9b36d0b604853fa5915c464d7f109f267708ffcbbe1d1ddae8b46d",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "927acb822e1062750b29b1994bdf4b65",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "237581": {
+    "fileDataID": 237581,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "278a6181d7d6c3155e1ff80259cb0353f6cf09b5424c6090feb64af69c8dd6f3",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "32d2062690d2f9a68c80887e67c4db27",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136052": {
+    "fileDataID": 136052,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "cebf64cfb5f5083f7c7b8eca48b718b04ae44d1575ce84d10547a42c69433555",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "566ea43922648315db4ba1364f622338",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "135932": {
+    "fileDataID": 135932,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "9c5bc14cf519c13b7231c8ef4b430d95c9d058e0ced0f257958be35f90d43f92",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "3eb4d0e9a6f86645859aa41565f8c3b5",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "135810": {
+    "fileDataID": 135810,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "8edf1fbc3635206522d7163236d642d001477865a9903aef755d7434aebe441e",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "ee16d90450b5ee129c7fdff875232bac",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "135846": {
+    "fileDataID": 135846,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "deb65f180e2e2604fd723a54f0775eb6f7ff3a0ac92770fe920ea8e1c466e586",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "8ba9f050d60529007f161823f000cb51",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136145": {
+    "fileDataID": 136145,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "8e03cce0aca1996fae122f06d9ff3ff78f196fccd03e72789e7d2f41ccff5bcb",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "335c4b95f632a38a52f75321ebac5084",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136172": {
+    "fileDataID": 136172,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "1817175349ff2e2e1f5eee335c3f96ca4a1400ebb5f0952c49930293f85e35cb",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "3b5206d7ef32716ef62c0ec773021e57",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136186": {
+    "fileDataID": 136186,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "0704a5a0e10ab495fc13a78a9998849fd81cd2f61ead17f9cc9d7bb9c79576dd",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "9e8d249d2c8a65da59d7bddf473d3e54",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136096": {
+    "fileDataID": 136096,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "f7c8dd8f4b9325e815e9093b683a00bcd413069bbc4d5f2b9ba73ea31425f53f",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "835dd84306ccabd3f365e6c3494c35c6",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "136041": {
+    "fileDataID": 136041,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "59195e4af73687c890584ad34e694604f73efbeae24ca277ec79db6d2010a32e",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection",
+    "retailCKey": "c123596dfab4cc12e1e59c0d498944a0",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  },
+  "132292": {
+    "fileDataID": 132292,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "e0de15ba0b152dfead7b6628a889e57567371d21ee4acf8706add0ef14a5af5b",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "132090": {
+    "fileDataID": 132090,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "f6c537d0e7578f5597c9b35478f555c895c1269e94b0297f9d6d1468294f63fa",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "132164": {
+    "fileDataID": 132164,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "94b18ac75e89789f3008dd94e96d8a5ec86f97e840ebcf161580e210a8472adc",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "132215": {
+    "fileDataID": 132215,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "fdd2267a3c3cfceb3bb36da4db104d47912b744dad8a79786c292522c0da280e",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "132276": {
+    "fileDataID": 132276,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "beb3b358d65478a157f1fe94419660f9badfcb6a53ded0e65305e2354d32c664",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "132222": {
+    "fileDataID": 132222,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "5bdbdea1bf1048f08492d49345de6278a4191fc240739fc575f2aa0606ece147",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "135893": {
+    "fileDataID": 135893,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "7040de65d8053e5ee445cbcb562d7aeb589fecf1ce35753bf4598b049e0ad36b",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "136051": {
+    "fileDataID": 136051,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "606979955541d50fd44256a45906b42caa09765c1c73fbb2d75c572165a2e845",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "135987": {
+    "fileDataID": 135987,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "ff38a00809be3383e74c9b1e7bf2e9de3b6c3ddd5b41b4f90398ecf73ac586fa",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection"
+  },
+  "461113": {
+    "fileDataID": 461113,
+    "kind": "texture",
+    "width": 64,
+    "height": 64,
+    "sha256": "9edb0b6287bb5217ff6b51501ece777059d51a6689f3c877519bd895751e7c84",
+    "verifiedBuild": 70938,
+    "available": true,
+    "verified": true,
+    "format": "BLP2",
+    "texCoord": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "provenance": "Local Forever CASC 1.60.1.70938; complete read, BLP decode and visual inspection; retail CKey from cached Blizzard 12.1.5.70783 metadata with network connections denied",
+    "retailCKey": "5e69ef7c14b3d41c707b453cfa94fef5",
+    "identicalRetailBytes": true,
+    "retailBuild": 70783
+  }
+}

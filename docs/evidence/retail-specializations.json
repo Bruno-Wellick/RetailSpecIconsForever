@@ -1,0 +1,254 @@
+[
+  {
+    "id": 62,
+    "classID": 8,
+    "name": "Arcane",
+    "icon": 135932,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 63,
+    "classID": 8,
+    "name": "Fire",
+    "icon": 135810,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 64,
+    "classID": 8,
+    "name": "Frost",
+    "icon": 135846,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 65,
+    "classID": 2,
+    "name": "Holy",
+    "icon": 135920,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 1
+  },
+  {
+    "id": 66,
+    "classID": 2,
+    "name": "Protection",
+    "icon": 236264,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 0
+  },
+  {
+    "id": 70,
+    "classID": 2,
+    "name": "Retribution",
+    "icon": 135873,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 71,
+    "classID": 1,
+    "name": "Arms",
+    "icon": 132355,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 72,
+    "classID": 1,
+    "name": "Fury",
+    "icon": 132347,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 73,
+    "classID": 1,
+    "name": "Protection",
+    "icon": 132341,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 0
+  },
+  {
+    "id": 102,
+    "classID": 11,
+    "name": "Balance",
+    "icon": 136096,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 103,
+    "classID": 11,
+    "name": "Feral",
+    "icon": 132115,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 104,
+    "classID": 11,
+    "name": "Guardian",
+    "icon": 132276,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 0
+  },
+  {
+    "id": 105,
+    "classID": 11,
+    "name": "Restoration",
+    "icon": 136041,
+    "orderIndex": 3,
+    "petTalentType": 0,
+    "role": 1
+  },
+  {
+    "id": 253,
+    "classID": 3,
+    "name": "Beast Mastery",
+    "icon": 461112,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 254,
+    "classID": 3,
+    "name": "Marksmanship",
+    "icon": 236179,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 255,
+    "classID": 3,
+    "name": "Survival",
+    "icon": 461113,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 256,
+    "classID": 5,
+    "name": "Discipline",
+    "icon": 135940,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 1
+  },
+  {
+    "id": 257,
+    "classID": 5,
+    "name": "Holy",
+    "icon": 237542,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 1
+  },
+  {
+    "id": 258,
+    "classID": 5,
+    "name": "Shadow",
+    "icon": 136207,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 259,
+    "classID": 4,
+    "name": "Assassination",
+    "icon": 236270,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 260,
+    "classID": 4,
+    "name": "Outlaw",
+    "icon": 236286,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 261,
+    "classID": 4,
+    "name": "Subtlety",
+    "icon": 132320,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 262,
+    "classID": 7,
+    "name": "Elemental",
+    "icon": 136048,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 263,
+    "classID": 7,
+    "name": "Enhancement",
+    "icon": 237581,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 264,
+    "classID": 7,
+    "name": "Restoration",
+    "icon": 136052,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 1
+  },
+  {
+    "id": 265,
+    "classID": 9,
+    "name": "Affliction",
+    "icon": 136145,
+    "orderIndex": 0,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 266,
+    "classID": 9,
+    "name": "Demonology",
+    "icon": 136172,
+    "orderIndex": 1,
+    "petTalentType": 0,
+    "role": 2
+  },
+  {
+    "id": 267,
+    "classID": 9,
+    "name": "Destruction",
+    "icon": 136186,
+    "orderIndex": 2,
+    "petTalentType": 0,
+    "role": 2
+  }
+]

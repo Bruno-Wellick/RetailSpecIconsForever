@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: RSIF BG Example
+## Notes: Optional executable integration fixture. Not compatibility with a real BG addon.
+## Notes-esES: Ejemplo opcional de integración; no es compatibilidad con un addon BG real.
+## Author: Bruno Wellick
+## Version: 1.0.0
+## OptionalDeps: RetailSpecIconsForever
+
+RSIF_BGExample.lua

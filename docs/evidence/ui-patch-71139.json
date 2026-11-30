@@ -1,0 +1,511 @@
+{
+  "auditDate": "2026-11-30",
+  "client": {
+    "installedVersion": "1.60.1.71139",
+    "interface": 16001,
+    "product": "wowf",
+    "versionEvidence": "Local World of Warcraft/.build.info"
+  },
+  "source": {
+    "repository": "https://github.com/Gethe/wow-ui-source",
+    "previousCommit": "734f065329cff4992835b01a84f210a297db91b6",
+    "currentCommit": "d9c22e32cb240afb82bb2ecefbb78ef935333f59",
+    "currentCommitMessage": "1.60.1 (71139)",
+    "currentCommitDate": "2026-11-25T19:16:23Z",
+    "comparedFiles": [
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/Blizzard_PlayerSpells.toc",
+        "previousBlob": "1281a3ecc1c262b56fb85b65abc0268b4e3cdd11",
+        "currentBlob": "1281a3ecc1c262b56fb85b65abc0268b4e3cdd11",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/Camelot/Blizzard_PlayerSpellsFrame.xml",
+        "previousBlob": "fa0b34d2a8b2414b83f68a99a040073e50022f71",
+        "currentBlob": "fa0b34d2a8b2414b83f68a99a040073e50022f71",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/Blizzard_PlayerSpellsFrame.lua",
+        "previousBlob": "56f4f7cf62e8bbda7dc26fe17e6074a08ecd3765",
+        "currentBlob": "56f4f7cf62e8bbda7dc26fe17e6074a08ecd3765",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/Camelot/Blizzard_PlayerSpellsFrame.lua",
+        "previousBlob": "62d29749a494ad70e7e1d5dbf34cee5918319ebb",
+        "currentBlob": "62d29749a494ad70e7e1d5dbf34cee5918319ebb",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/Camelot/ClassTalents/Blizzard_ClassTalentsFrame.lua",
+        "previousBlob": "ab2ddd768c62945a9c1c7d36ea0ec4735e1e746f",
+        "currentBlob": "ab2ddd768c62945a9c1c7d36ea0ec4735e1e746f",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/Camelot/ClassTalents/Blizzard_ClassTalentsFrame.xml",
+        "previousBlob": "e88388182d94810645c96284c535d92149b9b114",
+        "currentBlob": "e88388182d94810645c96284c535d92149b9b114",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/ClassTalents/Blizzard_ClassTalentsFrame.lua",
+        "previousBlob": "b3cfe71709e5ad0e6b20e6225dda5694ad19b845",
+        "currentBlob": "b3cfe71709e5ad0e6b20e6225dda5694ad19b845",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/Camelot/SpellBook/Blizzard_SpellBookFrame.lua",
+        "previousBlob": "83cadf2831d1ae61b6cc0de8de6f9fcb7a0242ae",
+        "currentBlob": "83cadf2831d1ae61b6cc0de8de6f9fcb7a0242ae",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookFrame.lua",
+        "previousBlob": "a8f590d8451e9a1bcd06c588308b4b5645978577",
+        "currentBlob": "a8f590d8451e9a1bcd06c588308b4b5645978577",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookCategory.lua",
+        "previousBlob": "55946ea5009004be1a6e173396d7d86a81f45ba4",
+        "currentBlob": "55946ea5009004be1a6e173396d7d86a81f45ba4",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_SharedXML/Shared/TabSystem/TabSystemTemplates.lua",
+        "previousBlob": "79d6a9c54a0ea00afc2604f0b6a38749fe328a7f",
+        "currentBlob": "79d6a9c54a0ea00afc2604f0b6a38749fe328a7f",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_SharedXML/Shared/TabSystem/TabSystemOwner.lua",
+        "previousBlob": "7149e45b5ce633c83919a2fb7ff7173aa0b701ab",
+        "currentBlob": "7149e45b5ce633c83919a2fb7ff7173aa0b701ab",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SharedTraitsDocumentation.lua",
+        "previousBlob": "b414e94a8fe6acd48ea97c0928052c12c054162d",
+        "currentBlob": "b414e94a8fe6acd48ea97c0928052c12c054162d",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua",
+        "previousBlob": "a7ed5b73985ddfa23d045e1bdbcc9713e9921a42",
+        "currentBlob": "a7ed5b73985ddfa23d045e1bdbcc9713e9921a42",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TraitConstantsDocumentation.lua",
+        "previousBlob": "2bba3c98df78ce978ca938277c02609224c68812",
+        "currentBlob": "2bba3c98df78ce978ca938277c02609224c68812",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleTextureBaseAPIDocumentation.lua",
+        "previousBlob": "adc0caeaeba3c941e9c2d31c9fa644d102054edf",
+        "currentBlob": "adc0caeaeba3c941e9c2d31c9fa644d102054edf",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFrameScriptObjectAPIDocumentation.lua",
+        "previousBlob": "736a214fe7a0c6c776e80ddb577332c306254dd2",
+        "currentBlob": "736a214fe7a0c6c776e80ddb577332c306254dd2",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleScriptRegionAPIDocumentation.lua",
+        "previousBlob": "e244d9eba05238cd1260a10ce34a14d07f7a6ae9",
+        "currentBlob": "e244d9eba05238cd1260a10ce34a14d07f7a6ae9",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TextureUtilsDocumentation.lua",
+        "previousBlob": "98490dfed139463441d7745f598c01c2c2d0d96a",
+        "currentBlob": "98490dfed139463441d7745f598c01c2c2d0d96a",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_SharedXMLBase/TextureUtil.lua",
+        "previousBlob": "ee04b7e39b8c8c30fd322dd67f8d31db8196cc04",
+        "currentBlob": "ee04b7e39b8c8c30fd322dd67f8d31db8196cc04",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_SharedXMLBase/CallbackRegistry.lua",
+        "previousBlob": "3affcc7a159c9dbf49f301ddc63d94921c7455d5",
+        "currentBlob": "3affcc7a159c9dbf49f301ddc63d94921c7455d5",
+        "unchanged": true
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_SharedXMLBase/GlobalCallbackRegistry.lua",
+        "previousBlob": "4bf8ea88bd71c2ddc04aacf8f5b230aee14128f6",
+        "currentBlob": "4bf8ea88bd71c2ddc04aacf8f5b230aee14128f6",
+        "unchanged": true
+      }
+    ],
+    "all22OperativeFilesByteIdentical": true
+  },
+  "nativeProjectAndResourceContracts": {
+    "sourceFiles": [
+      {
+        "path": "Interface/AddOns/Blizzard_ProjectConstants/Camelot/ProjectConstants.lua",
+        "blob": "c6e0065736c29c02b49b3fbc5cc3c8a57d775ea4"
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_ProjectConstants/Blizzard_ProjectConstants.toc",
+        "blob": "f151c7c8d9234fc834d1db68cdad6f9342d8bb8f"
+      },
+      {
+        "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ClientDocumentation.lua",
+        "blob": "5105403cdb3f643e40c245acac165bafde6d3e77"
+      }
+    ],
+    "projectMarker": {
+      "path": "Interface/AddOns/Blizzard_ProjectConstants/Camelot/ProjectConstants.lua",
+      "lines": [
+        1,
+        2
+      ],
+      "constants": {
+        "WOW_PROJECT_CAMELOT": 18
+      },
+      "identity": "WOW_PROJECT_ID == WOW_PROJECT_CAMELOT"
+    },
+    "loadSelector": {
+      "path": "Interface/AddOns/Blizzard_ProjectConstants/Blizzard_ProjectConstants.toc",
+      "line": 7,
+      "gameType": "camelot"
+    },
+    "resourceIdentityAPI": {
+      "path": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ClientDocumentation.lua",
+      "lines": [
+        29,
+        31,
+        35,
+        40
+      ],
+      "namespace": "global",
+      "name": "GetFileIDFromPath",
+      "argument": "filePath: cstring, nonnil",
+      "returns": "fileID: fileID, nonnil",
+      "secretArguments": "AllowedWhenUntainted",
+      "documentedSecretReturns": false,
+      "note": "Check the returned value is public and equals the expected FileDataID. Successful resolution establishes resource identity/availability, not pixel or byte equality."
+    }
+  },
+  "talentsForeverBook": {
+    "installedVersion": "0.38.34.20261129",
+    "interface": 16001,
+    "sourceRoot": "_forever_/Interface/AddOns/TalentsForeverBook",
+    "sourceSha256": {
+      "Core.lua": "ec1107a6cac027a9875d05870f162f4b8fd9666fa0a5e7b605fb513c3bb88a0a",
+      "UI.lua": "97438ec5c68042dfcf4c21a32540e702490e9139412b1351354cd296976f7d0c",
+      "Data.lua": "c20ada5f16c19a9f54d6fd6762c3188e4287dbcc2cd56fcb22ee404a7a349302"
+    },
+    "requiredMethods": [
+      "UI.TreeHot",
+      "UI.Refresh",
+      "UI.Show",
+      "UI.RebuildTrees"
+    ],
+    "sourceContracts": [
+      {
+        "path": "Core.lua",
+        "lines": [
+          4,
+          5,
+          6,
+          7,
+          513
+        ],
+        "description": "Public addon table D and TF.plan remain available; tree.en retains the original English identity after localization."
+      },
+      {
+        "path": "UI.lua",
+        "lines": [
+          8,
+          737,
+          764,
+          1074,
+          1079,
+          1098,
+          1106,
+          3607,
+          3856,
+          3866,
+          4822
+        ],
+        "description": "TreeHot returns the hot button parented to the branch panel; panel.icon remains the branch header. Both styles retain UV 0.07/0.93. RebuildTrees recreates panels, and talent-only Refresh does not redraw header art."
+      }
+    ],
+    "classCount": 9,
+    "branchCount": 27,
+    "treeIDsOrderLabelsAndDeclaredIconsMatchEarlierAudit": true,
+    "branches": [
+      {
+        "classToken": "SHAMAN",
+        "nativeKey": "elemental",
+        "treeID": 1082,
+        "hostTreeIndex": 1,
+        "englishLabel": "Elemental",
+        "declaredIconName": "spell_nature_lightning"
+      },
+      {
+        "classToken": "SHAMAN",
+        "nativeKey": "enhancement",
+        "treeID": 1082,
+        "hostTreeIndex": 2,
+        "englishLabel": "Enhancement",
+        "declaredIconName": "spell_nature_lightningshield"
+      },
+      {
+        "classToken": "SHAMAN",
+        "nativeKey": "restoration",
+        "treeID": 1082,
+        "hostTreeIndex": 3,
+        "englishLabel": "Restoration",
+        "declaredIconName": "spell_nature_magicimmunity"
+      },
+      {
+        "classToken": "DRUID",
+        "nativeKey": "balance",
+        "treeID": 1089,
+        "hostTreeIndex": 1,
+        "englishLabel": "Balance",
+        "declaredIconName": "spell_nature_starfall"
+      },
+      {
+        "classToken": "DRUID",
+        "nativeKey": "feral_combat",
+        "treeID": 1089,
+        "hostTreeIndex": 2,
+        "englishLabel": "Feral Combat",
+        "declaredIconName": "ability_racial_bearform"
+      },
+      {
+        "classToken": "DRUID",
+        "nativeKey": "restoration",
+        "treeID": 1089,
+        "hostTreeIndex": 3,
+        "englishLabel": "Restoration",
+        "declaredIconName": "spell_nature_healingtouch"
+      },
+      {
+        "classToken": "HUNTER",
+        "nativeKey": "beast_mastery",
+        "treeID": 1091,
+        "hostTreeIndex": 1,
+        "englishLabel": "Beast Mastery",
+        "declaredIconName": "ability_hunter_beasttaming"
+      },
+      {
+        "classToken": "HUNTER",
+        "nativeKey": "marksmanship",
+        "treeID": 1091,
+        "hostTreeIndex": 2,
+        "englishLabel": "Marksmanship",
+        "declaredIconName": "ability_marksmanship"
+      },
+      {
+        "classToken": "HUNTER",
+        "nativeKey": "survival",
+        "treeID": 1091,
+        "hostTreeIndex": 3,
+        "englishLabel": "Survival",
+        "declaredIconName": "ability_hunter_swiftstrike"
+      },
+      {
+        "classToken": "PALADIN",
+        "nativeKey": "holy",
+        "treeID": 1100,
+        "hostTreeIndex": 1,
+        "englishLabel": "Holy",
+        "declaredIconName": "spell_holy_holybolt"
+      },
+      {
+        "classToken": "PALADIN",
+        "nativeKey": "protection",
+        "treeID": 1100,
+        "hostTreeIndex": 2,
+        "englishLabel": "Protection",
+        "declaredIconName": "spell_holy_devotionaura"
+      },
+      {
+        "classToken": "PALADIN",
+        "nativeKey": "retribution",
+        "treeID": 1100,
+        "hostTreeIndex": 3,
+        "englishLabel": "Retribution",
+        "declaredIconName": "spell_holy_auraoflight"
+      },
+      {
+        "classToken": "ROGUE",
+        "nativeKey": "assassination",
+        "treeID": 1111,
+        "hostTreeIndex": 1,
+        "englishLabel": "Assassination",
+        "declaredIconName": "ability_rogue_eviscerate"
+      },
+      {
+        "classToken": "ROGUE",
+        "nativeKey": "combat",
+        "treeID": 1111,
+        "hostTreeIndex": 2,
+        "englishLabel": "Combat",
+        "declaredIconName": "ability_backstab"
+      },
+      {
+        "classToken": "ROGUE",
+        "nativeKey": "subtlety",
+        "treeID": 1111,
+        "hostTreeIndex": 3,
+        "englishLabel": "Subtlety",
+        "declaredIconName": "ability_stealth"
+      },
+      {
+        "classToken": "MAGE",
+        "nativeKey": "arcane",
+        "treeID": 1112,
+        "hostTreeIndex": 1,
+        "englishLabel": "Arcane",
+        "declaredIconName": "spell_holy_magicalsentry"
+      },
+      {
+        "classToken": "MAGE",
+        "nativeKey": "fire",
+        "treeID": 1112,
+        "hostTreeIndex": 2,
+        "englishLabel": "Fire",
+        "declaredIconName": "spell_fire_firebolt02"
+      },
+      {
+        "classToken": "MAGE",
+        "nativeKey": "frost",
+        "treeID": 1112,
+        "hostTreeIndex": 3,
+        "englishLabel": "Frost",
+        "declaredIconName": "spell_frost_frostbolt02"
+      },
+      {
+        "classToken": "PRIEST",
+        "nativeKey": "discipline",
+        "treeID": 1114,
+        "hostTreeIndex": 1,
+        "englishLabel": "Discipline",
+        "declaredIconName": "spell_holy_wordfortitude"
+      },
+      {
+        "classToken": "PRIEST",
+        "nativeKey": "holy",
+        "treeID": 1114,
+        "hostTreeIndex": 2,
+        "englishLabel": "Holy",
+        "declaredIconName": "spell_holy_guardianspirit"
+      },
+      {
+        "classToken": "PRIEST",
+        "nativeKey": "shadow",
+        "treeID": 1114,
+        "hostTreeIndex": 3,
+        "englishLabel": "Shadow",
+        "declaredIconName": "spell_shadow_shadowwordpain"
+      },
+      {
+        "classToken": "WARLOCK",
+        "nativeKey": "affliction",
+        "treeID": 1116,
+        "hostTreeIndex": 1,
+        "englishLabel": "Affliction",
+        "declaredIconName": "spell_shadow_deathcoil"
+      },
+      {
+        "classToken": "WARLOCK",
+        "nativeKey": "demonology",
+        "treeID": 1116,
+        "hostTreeIndex": 2,
+        "englishLabel": "Demonology",
+        "declaredIconName": "spell_shadow_metamorphosis"
+      },
+      {
+        "classToken": "WARLOCK",
+        "nativeKey": "destruction",
+        "treeID": 1116,
+        "hostTreeIndex": 3,
+        "englishLabel": "Destruction",
+        "declaredIconName": "spell_shadow_rainoffire"
+      },
+      {
+        "classToken": "WARRIOR",
+        "nativeKey": "arms",
+        "treeID": 1117,
+        "hostTreeIndex": 1,
+        "englishLabel": "Arms",
+        "declaredIconName": "ability_rogue_eviscerate"
+      },
+      {
+        "classToken": "WARRIOR",
+        "nativeKey": "fury",
+        "treeID": 1117,
+        "hostTreeIndex": 2,
+        "englishLabel": "Fury",
+        "declaredIconName": "ability_warrior_innerrage"
+      },
+      {
+        "classToken": "WARRIOR",
+        "nativeKey": "protection",
+        "treeID": 1117,
+        "hostTreeIndex": 3,
+        "englishLabel": "Protection",
+        "declaredIconName": "inv_shield_06"
+      }
+    ],
+    "compatibilityPolicy": {
+      "versionStringIsGate": false,
+      "requiredClassCount": 9,
+      "requiredBranchesPerClass": 3,
+      "identityFields": [
+        "classToken",
+        "treeID",
+        "hostTreeIndex",
+        "English en/name"
+      ],
+      "requirePublicMethodsAndIdentityData": true,
+      "revalidateModelAtRender": true,
+      "rejectChangedModelOrMissingMethods": true,
+      "unknownPlannedClass": "preserve-host",
+      "note": "Version text is metadata. Compatible updates remain enabled when actual rendering/data contracts validate; arbitrary future source changes are not guaranteed compatible."
+    }
+  },
+  "validation": {
+    "sourceReview": true,
+    "automatedFixtures": {
+      "adaptersAssertions": 65,
+      "lifecycleAssertionsPerBuild": 207,
+      "buildFixtures": [
+        71139,
+        71140
+      ],
+      "syntheticFutureHostVersion": "999.42.future",
+      "cases": [
+        "future host version with valid model passes",
+        "known version with missing method fails independently",
+        "changed/missing/restricted branch data fails",
+        "all 25 replaceable branches and Combat/Feral exceptions",
+        "current owner/pooled rows, no duplicate hooks, combat deferral, later writer wins"
+      ]
+    },
+    "runtime": "LuaJIT host/API fixtures",
+    "inGameVerified": false,
+    "resourceByteEqualityVerifiedByThisReceipt": false
+  },
+  "conclusion": {
+    "operativeBlizzardSourceContractsUnchanged": true,
+    "installedTFBPublicContractsCompatible": true,
+    "noExactPatchOrHostVersionGateRequired": true,
+    "automaticCompatibilityDependsOnCurrentPublicContracts": true,
+    "imageByteAuditAndGameVisualValidationAreSeparate": true
+  }
+}

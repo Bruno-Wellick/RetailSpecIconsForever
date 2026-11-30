@@ -1,0 +1,65 @@
+[
+  {
+    "name": "SkillLine",
+    "layout": "6763217C",
+    "url": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/SkillLine.dbd",
+    "columns": "COLUMNS\nint ID\nint<SkillLineCategory::ID> CategoryID\nlocstring DisplayName_lang\nlocstring Description_lang\nint<SpellIcon::ID> SpellIconID\nlocstring AlternateVerb_lang\nint CanLink\nint<SkillLine::ID> ParentSkillLineID\nint Flags\nlocstring HordeDisplayName_lang\nint ParentTierIndex\nint<FileData::ID> SpellIconFileID\nint SkillCostsID\nint RaceMask\nint ClassMask\nint ExcludeRace\nint ExcludeClass\nint SkillType // 0: Class, 1: Special, 2: Racial, 3: Primary Profession (Talent Tree), 4: Secondary Profession\nint MinCharLevel\nint MaxRank\nint Abandonable\nstring NeutralDisplayName\nint SpellBookSpellID?\nint<SharedString::ID> ExpansionNameSharedStringID?\nint<SharedString::ID> HordeExpansionNameSharedStringID?",
+    "fields": [
+      "DisplayName_lang",
+      "AlternateVerb_lang",
+      "Description_lang",
+      "HordeDisplayName_lang",
+      "NeutralDisplayName",
+      "$id$ID<32>",
+      "CategoryID<8>",
+      "SpellIconFileID<32>",
+      "CanLink<8>",
+      "ParentSkillLineID<u32>",
+      "ParentTierIndex<32>",
+      "Flags<32>",
+      "SpellBookSpellID<32>",
+      "ExpansionNameSharedStringID<32>",
+      "HordeExpansionNameSharedStringID<32>"
+    ],
+    "build": "1.60.1.70938",
+    "inspectedDate": "2026-11-13"
+  },
+  {
+    "name": "ChrSpecialization",
+    "layout": "DAB4CA4B",
+    "url": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/ChrSpecialization.dbd",
+    "columns": "COLUMNS\nint ID\nstring BackgroundFile\nint<ChrClasses::ID> ClassID\nint<Spell::ID> MasterySpellID\nint OrderIndex\nint PetTalentType\nint Role\nint<SpellIcon::ID> SpellIconID\nint RaidBuffs\nint Flags\nlocstring Name_lang\nlocstring Description_lang\nint MaxBuffs\nint PrimaryStatOrder\nint<AnimReplacementSet::ID> AnimReplacements\nlocstring FemaleName_lang\nint PrimaryStatPriority\nint<FileData::ID> SpellIconFileID",
+    "fields": [
+      "Name_lang",
+      "FemaleName_lang",
+      "Description_lang",
+      "$id$ID<32>",
+      "$relation$ClassID<8>",
+      "OrderIndex<8>",
+      "PetTalentType<8>",
+      "Role<8>",
+      "Flags<32>",
+      "SpellIconFileID<32>",
+      "PrimaryStatPriority<8>",
+      "AnimReplacements<32>",
+      "MasterySpellID<32>[2]"
+    ],
+    "build": "1.60.1.70938",
+    "inspectedDate": "2026-11-13"
+  },
+  {
+    "name": "TraitNodeGroupDisplayInfo",
+    "layout": "75AEB7FD",
+    "url": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/TraitNodeGroupDisplayInfo.dbd",
+    "columns": "COLUMNS\nint ID\nint<TraitNodeGroup::ID> TraitNodeGroupID?\nint<SkillLine::ID> SkillLineID?\nint OrderIndex?\nint<TraitTree::ID> TraitTreeID?",
+    "fields": [
+      "$noninline,id$ID<32>",
+      "TraitNodeGroupID<32>",
+      "SkillLineID<32>",
+      "OrderIndex<32>",
+      "$noninline,relation$TraitTreeID<32>"
+    ],
+    "build": "1.60.1.70938",
+    "inspectedDate": "2026-11-13"
+  }
+]

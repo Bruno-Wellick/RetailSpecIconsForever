@@ -1,0 +1,58 @@
+{
+  "foreverVersion": "1.60.1.70938",
+  "retailVersion": "12.1.5.70783",
+  "retailBuildKey": "bc493ecb2898766c0f8947a99b4b3d65",
+  "cascLibCommit": "6b889ec8f421cbc9baccec296c582362ab917887",
+  "cascLibLicense": "MIT",
+  "decodedNativeDescriptors": 27,
+  "decodedUniqueAssets": 33,
+  "nativeToRetailChanges": 8,
+  "equivalentAlreadySameImage": 16,
+  "preserveExceptions": 3,
+  "files": {
+    "retail-1343390.db2": {
+      "length": 9224,
+      "sha256": "27b5a647e3d7b37b6c694fdcabb1189d78fe8cf2d3e99155c9306431716c445c"
+    },
+    "1361031.db2": {
+      "length": 6200,
+      "sha256": "8382ed5dfebb357727f69c90d50043ebec4e8fc1deab555a573b903bcd209546"
+    },
+    "1240935.db2": {
+      "length": 14432,
+      "sha256": "3e091c71b4bdc0afa0c52769362464357306b39f38595a91e43323f322a6264f"
+    },
+    "7935808.db2": {
+      "length": 774,
+      "sha256": "e2eff1f4119023bd35fb909c9b98c9076ef1da35744c52eca0d87174cecb3cf6"
+    },
+    "4505477.db2": {
+      "length": 486,
+      "sha256": "82c513a8815f47a1291ef765ff93b05ec912ed4afbd531a077c7ff0a8f656eb9"
+    },
+    "4420305.db2": {
+      "length": 778,
+      "sha256": "644bb1925311919ee52836f4f9b658181d9453ccae077cf26ef5c8718e19b7b0"
+    },
+    "4420300.db2": {
+      "length": 4806,
+      "sha256": "236c7bab2dabef588384b7459e55e02e9f0911e0639bced9e9477ed98452985f"
+    },
+    "2178102.db2": {
+      "length": 1847,
+      "sha256": "d9be8139530136daf466f9424a34e03fb3cdde2ae82554b851fa2a928428052b"
+    },
+    "1343390.db2": {
+      "length": 1072,
+      "sha256": "f94e046789d0a7c965c9a8b6164725ca663263256d3f70982ec39a483545974c"
+    },
+    "retail/versions": {
+      "length": 1220,
+      "sha256": "a30d4de410d5ff65a682940077e7b1dc200a6a1deed095dd02676c57a5104440"
+    },
+    "retail/cdns": {
+      "length": 1338,
+      "sha256": "b7ef75108cc94acfe46d7ef2101488c2c33155b15a291e1d2b010b021018b540"
+    }
+  }
+}

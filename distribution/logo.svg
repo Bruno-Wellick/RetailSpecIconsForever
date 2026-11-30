@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="title description">
+  <title id="title">RetailSpecIconsForever project avatar</title>
+  <desc id="description">Original RSIF and FOREVER typographic mark by Bruno Wellick. MIT licensed. No Blizzard or other game artwork. This is not an in-game specialization icon.</desc>
+  <metadata>Copyright (c) 2026 Bruno Wellick. Original project branding, licensed under MIT. PNG rendering uses the installed Noto Sans Bold font; no font binary is distributed.</metadata>
+  <rect x="0" y="0" width="400" height="400" fill="#101d2d"/>
+  <rect x="28" y="28" width="344" height="344" rx="24" fill="none" stroke="#5ae0c4" stroke-width="2"/>
+  <text x="200" y="218" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="92" font-weight="700" fill="#f4f8ff">RSIF</text>
+  <text x="200" y="267" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" fill="#5ae0c4">FOREVER</text>
+  <path d="M148 291H252" fill="none" stroke="#5ae0c4" stroke-width="2"/>
+</svg>

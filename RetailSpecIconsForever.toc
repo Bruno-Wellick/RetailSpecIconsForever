@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: RetailSpecIconsForever
+## Notes: Original retail specialization artwork for verified Forever talent branches.
+## Notes-esES: Arte original de especializaciones retail para ramas verificadas de Forever.
+## Author: Bruno Wellick
+## Version: 0.2.1
+## X-License: MIT
+## SavedVariables: RetailSpecIconsForeverDB
+## OptionalDeps: TalentsForeverBook
+
+Core/Init.lua
+Data/Equivalences.lua
+UI/Locale.lua
+Core/Client.lua
+Core/Config.lua
+Core/Resolver.lua
+Core/Presentation.lua
+Core/Integrations.lua
+Core/API.lua
+UI/Options.lua
+Integrations/Blizzard.lua
+Integrations/TalentsForeverBook.lua
+Core/Main.lua

@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "groupID": 11326,
+    "skillLineID": 375,
+    "orderIndex": 0,
+    "treeID": 1082
+  },
+  {
+    "id": 2,
+    "groupID": 11363,
+    "skillLineID": 373,
+    "orderIndex": 1,
+    "treeID": 1082
+  },
+  {
+    "id": 3,
+    "groupID": 11362,
+    "skillLineID": 374,
+    "orderIndex": 2,
+    "treeID": 1082
+  },
+  {
+    "id": 4,
+    "groupID": 11328,
+    "skillLineID": 574,
+    "orderIndex": 0,
+    "treeID": 1089
+  },
+  {
+    "id": 5,
+    "groupID": 11347,
+    "skillLineID": 134,
+    "orderIndex": 1,
+    "treeID": 1089
+  },
+  {
+    "id": 6,
+    "groupID": 11340,
+    "skillLineID": 573,
+    "orderIndex": 2,
+    "treeID": 1089
+  },
+  {
+    "id": 7,
+    "groupID": 11372,
+    "skillLineID": 50,
+    "orderIndex": 0,
+    "treeID": 1091
+  },
+  {
+    "id": 8,
+    "groupID": 11371,
+    "skillLineID": 163,
+    "orderIndex": 1,
+    "treeID": 1091
+  },
+  {
+    "id": 9,
+    "groupID": 11370,
+    "skillLineID": 51,
+    "orderIndex": 2,
+    "treeID": 1091
+  },
+  {
+    "id": 10,
+    "groupID": 11486,
+    "skillLineID": 594,
+    "orderIndex": 0,
+    "treeID": 1100
+  },
+  {
+    "id": 11,
+    "groupID": 11541,
+    "skillLineID": 267,
+    "orderIndex": 1,
+    "treeID": 1100
+  },
+  {
+    "id": 12,
+    "groupID": 11559,
+    "skillLineID": 184,
+    "orderIndex": 2,
+    "treeID": 1100
+  },
+  {
+    "id": 13,
+    "groupID": 11580,
+    "skillLineID": 253,
+    "orderIndex": 0,
+    "treeID": 1111
+  },
+  {
+    "id": 14,
+    "groupID": 11573,
+    "skillLineID": 38,
+    "orderIndex": 1,
+    "treeID": 1111
+  },
+  {
+    "id": 15,
+    "groupID": 11572,
+    "skillLineID": 39,
+    "orderIndex": 2,
+    "treeID": 1111
+  },
+  {
+    "id": 16,
+    "groupID": 11582,
+    "skillLineID": 237,
+    "orderIndex": 0,
+    "treeID": 1112
+  },
+  {
+    "id": 17,
+    "groupID": 11594,
+    "skillLineID": 8,
+    "orderIndex": 1,
+    "treeID": 1112
+  },
+  {
+    "id": 18,
+    "groupID": 11601,
+    "skillLineID": 6,
+    "orderIndex": 2,
+    "treeID": 1112
+  },
+  {
+    "id": 19,
+    "groupID": 11608,
+    "skillLineID": 613,
+    "orderIndex": 0,
+    "treeID": 1114
+  },
+  {
+    "id": 20,
+    "groupID": 11615,
+    "skillLineID": 56,
+    "orderIndex": 1,
+    "treeID": 1114
+  },
+  {
+    "id": 21,
+    "groupID": 11622,
+    "skillLineID": 78,
+    "orderIndex": 2,
+    "treeID": 1114
+  },
+  {
+    "id": 22,
+    "groupID": 11629,
+    "skillLineID": 355,
+    "orderIndex": 0,
+    "treeID": 1116
+  },
+  {
+    "id": 23,
+    "groupID": 11636,
+    "skillLineID": 354,
+    "orderIndex": 1,
+    "treeID": 1116
+  },
+  {
+    "id": 24,
+    "groupID": 11637,
+    "skillLineID": 593,
+    "orderIndex": 2,
+    "treeID": 1116
+  },
+  {
+    "id": 25,
+    "groupID": 11650,
+    "skillLineID": 26,
+    "orderIndex": 0,
+    "treeID": 1117
+  },
+  {
+    "id": 26,
+    "groupID": 11657,
+    "skillLineID": 256,
+    "orderIndex": 1,
+    "treeID": 1117
+  },
+  {
+    "id": 27,
+    "groupID": 11670,
+    "skillLineID": 257,
+    "orderIndex": 2,
+    "treeID": 1117
+  }
+]

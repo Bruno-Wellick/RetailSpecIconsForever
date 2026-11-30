@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "title": "RetailSpecIconsForever",
+  "slug": "retail-spec-icons-forever",
+  "author": "Bruno Wellick",
+  "label": "RetailSpecIconsForever 0.2.1 Beta",
+  "summary": "Original retail specialization artwork for verified talent branches in WoW Forever.",
+  "version": "0.2.1",
+  "releaseType": "beta",
+  "license": "MIT",
+  "game": {
+    "name": "World of Warcraft",
+    "flavor": "forever",
+    "version": "1.60.1",
+    "interface": 16001
+  },
+  "status": "unpublished",
+  "curseforgeProjectId": null,
+  "curseforgeGameVersionId": null,
+  "repositoryUrl": null,
+  "releaseUrl": null,
+  "curseforgeUrl": null,
+  "wowupListingUrl": null,
+  "avatar": {
+    "source": "logo.svg",
+    "png": "logo.png",
+    "width": 400,
+    "height": 400,
+    "license": "MIT",
+    "provenance": "Original RSIF / FOREVER typographic project branding by Bruno Wellick. No Blizzard artwork. Not an in-game icon asset. PNG rendered with Pillow and the installed Noto Sans Bold font; no font binary is distributed."
+  }
+}
