@@ -1,0 +1,14 @@
+{
+  "projectId": 1843216,
+  "fileId": 9939214,
+  "gameVersionId": 17053,
+  "gameVersion": "1.60.1",
+  "gameVersionTypeID": 88568,
+  "releaseType": "beta",
+  "filename": "RetailSpecIconsForever-0.2.1-forever.zip",
+  "sha256": "17c7ae5e4a754903db863fa2790d3cd33851251998b89492b3d7238052c43b23",
+  "httpStatus": 200,
+  "publicAvailability": "not-verified",
+  "recordedAt": "2026-11-30T22:07:16.320539+00:00",
+  "verification": "Official author upload API returned HTTP 200 and a file ID. Project/file approval and public availability have not been independently verified."
+}

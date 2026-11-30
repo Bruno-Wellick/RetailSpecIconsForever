@@ -14,9 +14,9 @@
     "version": "1.60.1",
     "interface": 16001
   },
-  "status": "github-published-curseforge-unpublished",
-  "curseforgeProjectId": null,
-  "curseforgeGameVersionId": null,
+  "status": "github-published-curseforge-file-submitted",
+  "curseforgeProjectId": 1843216,
+  "curseforgeGameVersionId": 17053,
   "repositoryUrl": "https://github.com/Bruno-Wellick/RetailSpecIconsForever",
   "releaseUrl": "https://github.com/Bruno-Wellick/RetailSpecIconsForever/releases/tag/v0.2.1",
   "curseforgeUrl": null,
@@ -28,5 +28,7 @@
     "height": 1254,
     "license": "MIT",
     "provenance": "Original RSIF FOREVER fantasy project branding commissioned by Bruno Wellick and generated with OpenAI image_gen on 2026-11-30. Gold arcane emblem and infinity motif; no Blizzard assets or specialization icons used as inputs. Original generated PNG preserved without resizing or retouching. See ARTWORK.md and logo-fantasy.prompt.md."
-  }
+  },
+  "curseforgeFileId": 9939214,
+  "curseforgeStatus": "submitted-public-availability-unverified"
 }

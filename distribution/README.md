@@ -31,6 +31,8 @@ Reference: [WowUp Hub documentation](https://wowup.io/guide/wowup/hub). GitHub p
 
 ## CurseForge
 
+The 0.2.1 beta was accepted by the official author upload API: project **1843216**, file **9939214**, Forever 1.60.1 game-version ID **17053**. The uploaded ZIP matches the GitHub release byte for byte. See [the submission record](curseforge-submission.json). Approval and public availability have not been independently verified; check the project and its Files tab in the [Author Portal](https://authors.curseforge.com/). No public slug or download URL is inferred from the upload response.
+
 Use the signed-in author dashboard to create a World of Warcraft Addons project with the title, English summary and MIT license in `project.json`, the English description in `project-description.md`, and the square `logo-fantasy.png` avatar (1254×1254, exceeding the 400×400 minimum).
 
 Upload the main ZIP with `changelog.md`, select **Beta** and the actual **Forever 1.60.1** game version offered by the service, and submit for moderation. Enable third-party distribution if offered so compatible managers may obtain it. Record the assigned project ID and public URLs only after creation. Add `X-Curse-Project-ID` to the TOC only when the real project ID exists.
