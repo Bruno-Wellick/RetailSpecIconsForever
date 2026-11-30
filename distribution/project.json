@@ -14,11 +14,11 @@
     "version": "1.60.1",
     "interface": 16001
   },
-  "status": "github-repository-created",
+  "status": "github-published-curseforge-unpublished",
   "curseforgeProjectId": null,
   "curseforgeGameVersionId": null,
   "repositoryUrl": "https://github.com/Bruno-Wellick/RetailSpecIconsForever",
-  "releaseUrl": null,
+  "releaseUrl": "https://github.com/Bruno-Wellick/RetailSpecIconsForever/releases/tag/v0.2.1",
   "curseforgeUrl": null,
   "wowupListingUrl": null,
   "avatar": {
