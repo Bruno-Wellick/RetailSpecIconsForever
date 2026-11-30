@@ -8,10 +8,14 @@ Original retail specialization artwork for **WoW Forever/Camelot, interface 1600
 
 ## Installation
 
+Download the main ZIP from [GitHub Releases](https://github.com/Bruno-Wellick/RetailSpecIconsForever/releases). Version 0.2.1 is a beta; in-game validation remains pending.
+
 1. Download the main `RetailSpecIconsForever` release ZIP and close the game.
 2. Extract its single `RetailSpecIconsForever` folder into `_forever_/Interface/AddOns/`.
 3. Confirm that `Interface/AddOns/RetailSpecIconsForever/RetailSpecIconsForever.toc` exists, without an extra nested folder.
 4. Enable the addon in the character selection addon list, then enter the game.
+
+In **WowUp**, select the Forever installation and use **Get Addons → Install from URL** with `https://github.com/Bruno-Wellick/RetailSpecIconsForever`. Select the **Beta** channel if needed. Use the repository URL to receive updates. URL installation does not establish WowUp Hub search indexing.
 
 Supported integrations activate automatically when their UI is available. You do not need to select a specialization, choose an icon style or run a command to activate them. No external UI suite or minimap button is required.
 

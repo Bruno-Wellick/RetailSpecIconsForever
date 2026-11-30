@@ -10,9 +10,13 @@ La entrega **0.2.1** incluye documentación en inglés, comprobaciones de UI en 
 
 ## Instalación
 
+Descarga el ZIP desde las [publicaciones de GitHub](https://github.com/Bruno-Wellick/RetailSpecIconsForever/releases). La entrega 0.2.1 es una beta: las comprobaciones dentro de WoW siguen pendientes.
+
 1. Cierra el juego y extrae `RetailSpecIconsForever-0.2.1-forever.zip` en `_forever_/Interface/AddOns/`.
 2. Debe quedar `Interface/AddOns/RetailSpecIconsForever/RetailSpecIconsForever.toc`, sin una carpeta doble.
 3. Actívalo en la lista de addons. Todas las superficies compatibles declaradas se activan automáticamente cuando su interfaz está disponible; no hay que escoger una spec ni un estilo.
+
+En **WowUp**, selecciona tu instalación de Forever y usa **Get Addons → Install from URL** con `https://github.com/Bruno-Wellick/RetailSpecIconsForever`. Selecciona el canal **Beta** si fuese necesario. Usa la URL del repositorio para recibir actualizaciones. La instalación por URL no implica que aparezca en la búsqueda de WowUp Hub.
 
 La versión **0.2.0** elimina el bloqueo por número exacto de build y versión de TalentsForeverBook. Los parches compatibles siguen funcionando automáticamente: cada recurso debe conservar su ruta e identificador original, y el planificador debe mantener sus métodos y modelo de ramas. Se han comprobado nuevamente la build **71139** y TalentsForeverBook **0.38.34.20261129**. Las preferencias actuales se conservan.
 
